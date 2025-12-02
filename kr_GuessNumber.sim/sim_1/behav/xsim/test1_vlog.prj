@@ -1,0 +1,20 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../kr_GuessNumber.srcs/sources_1/new/Counter.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/PS2.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/PS2_DC.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/PS2_Manager.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/SevenSegmentLED.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/clk_div.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/fibonacci_lag_generator.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/game_controller.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/guess_number_system.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/main.v" \
+"../../../../kr_GuessNumber.srcs/sources_1/new/range_controller.v" \
+"../../../../kr_GuessNumber.srcs/sim_1/new/test1.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

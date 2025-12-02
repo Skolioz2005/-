@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="test1_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="test1" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="31.000001 us"></ZoomEndTime>
+      <Cursor1Time time="8.500000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="136"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="16" />
+   <wvobject fp_name="/test1/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/PS2_clk" type="logic">
+      <obj_property name="ElementShortName">PS2_clk</obj_property>
+      <obj_property name="ObjectShortName">PS2_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/PS2_dat" type="logic">
+      <obj_property name="ElementShortName">PS2_dat</obj_property>
+      <obj_property name="ObjectShortName">PS2_dat</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/attempts_left_out" type="array">
+      <obj_property name="ElementShortName">attempts_left_out[2:0]</obj_property>
+      <obj_property name="ObjectShortName">attempts_left_out[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/target_number_out" type="array">
+      <obj_property name="ElementShortName">target_number_out[9:0]</obj_property>
+      <obj_property name="ObjectShortName">target_number_out[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/start_game" type="logic">
+      <obj_property name="ElementShortName">start_game</obj_property>
+      <obj_property name="ObjectShortName">start_game</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/ps2_manager/out" type="array">
+      <obj_property name="ElementShortName">out[9:0]</obj_property>
+      <obj_property name="ObjectShortName">out[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/random_gen/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/random_gen/reset_n" type="logic">
+      <obj_property name="ElementShortName">reset_n</obj_property>
+      <obj_property name="ObjectShortName">reset_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/range_ctrl/scaled_value" type="array">
+      <obj_property name="ElementShortName">scaled_value[9:0]</obj_property>
+      <obj_property name="ObjectShortName">scaled_value[9:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/game_ctrl/game_state" type="array">
+      <obj_property name="ElementShortName">game_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">game_state[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/game_ctrl/waiting_for_random" type="logic">
+      <obj_property name="ElementShortName">waiting_for_random</obj_property>
+      <obj_property name="ObjectShortName">waiting_for_random</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/game_ctrl/hint" type="array">
+      <obj_property name="ElementShortName">hint[1:0]</obj_property>
+      <obj_property name="ObjectShortName">hint[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/uut/game_ctrl/attempts_left" type="array">
+      <obj_property name="ElementShortName">attempts_left[2:0]</obj_property>
+      <obj_property name="ObjectShortName">attempts_left[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/shift_register" type="array">
+      <obj_property name="ElementShortName">shift_register[31:0]</obj_property>
+      <obj_property name="ObjectShortName">shift_register[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test1/uut/result" type="array">
+      <obj_property name="ElementShortName">result[9:0]</obj_property>
+      <obj_property name="ObjectShortName">result[9:0]</obj_property>
+   </wvobject>
+</wave_config>
